@@ -36,7 +36,7 @@ repositories {
 }
 
 dependencies {
-    implementation("commons-io:commons-io:2.5")
+    implementation("commons-io:commons-io:2.22.0")
     implementation("javax.validation:validation-api:2.0.1.Final")
     implementation("org.springframework.boot:spring-boot-starter")
     implementation("org.springframework.boot:spring-boot-starter-web")
